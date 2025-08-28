@@ -1,0 +1,9 @@
+public class ejercicio4 {
+    public static void main(String[] args) {
+        System.out.println("FOR: numeros del 1 al 10");
+        for (int i = 1; i <= 10; i++) {
+            System.out.println("5 * " +i+" = " + 5*i);
+        }
+    }
+
+    }
